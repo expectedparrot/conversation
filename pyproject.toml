@@ -25,6 +25,9 @@ dependencies = [
     "requests>=2",
 ]
 
+[project.scripts]
+conversation = "conversation.cli:main"
+
 [project.urls]
 Homepage = "https://github.com/expectedparrot/conversation"
 Repository = "https://github.com/expectedparrot/conversation"

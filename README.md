@@ -2,7 +2,7 @@
 
 A standalone package for simulating multi-agent conversations using [EDSL](https://github.com/expectedparrot/edsl) and [Expected Parrot](https://www.expectedparrot.com) (Coop) for language model inference.
 
-Planning a study with Conversation? Read the [workflow guide](GUIDE.md) before drafting the plan. It is available before installation.
+Run `conversation guide` to read the installed [Python quick start](#quick-start) and API examples. A conversation runs in your Python process.
 
 ## Overview
 
