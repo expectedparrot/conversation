@@ -2,6 +2,8 @@
 
 A standalone package for simulating multi-agent conversations using [EDSL](https://github.com/expectedparrot/edsl) and [Expected Parrot](https://www.expectedparrot.com) (Coop) for language model inference.
 
+Run `conversation guide` to read the installed [Python quick start](#quick-start) and API examples. A conversation runs in your Python process.
+
 ## Overview
 
 Each conversation is a sequence of turns between EDSL `Agent` objects. At every turn, the current speaker is asked a `QuestionFreeText` whose prompt contains the conversation history so far. The answer becomes the next statement, and the cycle continues until a turn limit or stopping condition is reached.
